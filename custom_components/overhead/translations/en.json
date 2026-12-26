@@ -1,0 +1,58 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Overhead",
+        "data": {
+          "source": "Flights in the area",
+          "radius_km": "Distance",
+          "home_airport": "Home airport",
+          "switch_margin_km": "Switching margin"
+        },
+        "data_description": {
+          "source": "The Flightradar24 sensor that lists nearby flights.",
+          "radius_km": "How close a flight must be to count as overhead. The Flightradar24 area must be at least this big.",
+          "home_airport": "The three-letter code of the airport nearby, such as JFK. The display then shows only the city at the other end. Leave it empty if there is none.",
+          "switch_margin_km": "How much closer another flight must be before it replaces the one shown."
+        },
+        "description": "Choose which flights count as overhead."
+      }
+    },
+    "error": {
+      "invalid_airport": "Enter a three-letter airport code, such as JFK."
+    },
+    "abort": {
+      "no_flightradar24": "Install and set up the Flightradar24 integration first, then add Overhead again.",
+      "entity_id_taken": "Another entity already uses {entity_id}. If you used the overhead.yaml package, remove the file, restart Home Assistant, delete the old entity under Settings > Devices & services > Entities, then add Overhead again."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Overhead settings",
+        "data": {
+          "source": "Flights in the area",
+          "radius_km": "Distance",
+          "home_airport": "Home airport",
+          "switch_margin_km": "Switching margin"
+        },
+        "data_description": {
+          "source": "The Flightradar24 sensor that lists nearby flights.",
+          "radius_km": "How close a flight must be to count as overhead. The Flightradar24 area must be at least this big.",
+          "home_airport": "The three-letter code of the airport nearby, such as JFK. The display then shows only the city at the other end. Leave it empty if there is none.",
+          "switch_margin_km": "How much closer another flight must be before it replaces the one shown."
+        }
+      }
+    },
+    "error": {
+      "invalid_airport": "Enter a three-letter airport code, such as JFK."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "flight": {
+        "name": "Flight"
+      }
+    }
+  }
+}

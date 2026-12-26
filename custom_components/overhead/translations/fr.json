@@ -1,0 +1,58 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurer Overhead",
+        "data": {
+          "source": "Vols dans la zone",
+          "radius_km": "Distance",
+          "home_airport": "Aéroport local",
+          "switch_margin_km": "Marge de changement"
+        },
+        "data_description": {
+          "source": "Le capteur Flightradar24 qui liste les vols à proximité.",
+          "radius_km": "À quelle distance un vol est considéré comme au-dessus de vous. La zone de Flightradar24 doit être au moins aussi grande.",
+          "home_airport": "Le code à trois lettres de l'aéroport voisin, comme CDG. L'écran n'affiche alors que la ville à l'autre bout. Laissez vide s'il n'y en a pas.",
+          "switch_margin_km": "De combien un autre vol doit être plus proche pour remplacer celui affiché."
+        },
+        "description": "Choisissez quels vols sont considérés comme au-dessus de vous."
+      }
+    },
+    "error": {
+      "invalid_airport": "Entrez un code d'aéroport à trois lettres, comme CDG."
+    },
+    "abort": {
+      "no_flightradar24": "Installez et configurez d'abord l'intégration Flightradar24, puis ajoutez de nouveau Overhead.",
+      "entity_id_taken": "Une autre entité utilise déjà {entity_id}. Si vous utilisiez le fichier overhead.yaml, supprimez-le, redémarrez Home Assistant, supprimez l'ancienne entité dans Paramètres > Appareils et services > Entités, puis ajoutez de nouveau Overhead."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Paramètres d'Overhead",
+        "data": {
+          "source": "Vols dans la zone",
+          "radius_km": "Distance",
+          "home_airport": "Aéroport local",
+          "switch_margin_km": "Marge de changement"
+        },
+        "data_description": {
+          "source": "Le capteur Flightradar24 qui liste les vols à proximité.",
+          "radius_km": "À quelle distance un vol est considéré comme au-dessus de vous. La zone de Flightradar24 doit être au moins aussi grande.",
+          "home_airport": "Le code à trois lettres de l'aéroport voisin, comme CDG. L'écran n'affiche alors que la ville à l'autre bout. Laissez vide s'il n'y en a pas.",
+          "switch_margin_km": "De combien un autre vol doit être plus proche pour remplacer celui affiché."
+        }
+      }
+    },
+    "error": {
+      "invalid_airport": "Entrez un code d'aéroport à trois lettres, comme CDG."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "flight": {
+        "name": "Vol"
+      }
+    }
+  }
+}
