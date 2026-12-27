@@ -4,6 +4,8 @@ A Home Assistant integration that picks the flight passing over your home and pr
 
 It creates `sensor.overhead_flight`. Its state is the flight number, or `none` when nothing is overhead. Its attributes hold the cities, airport codes, local times, aircraft model, airline, band colour and logo address. An ESPHome display can read them directly, and so can a dashboard or an automation.
 
+The ESPHome configuration for the display isn't here yet. It will be added once it has run on the real hardware.
+
 ## Install
 
 1. Install the [Flightradar24 integration](https://github.com/AlexandrErohin/home-assistant-flightradar24) and set it up with your location. Its radius is in metres, and must be at least as big as the distance you choose for Overhead.
