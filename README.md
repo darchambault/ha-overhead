@@ -32,10 +32,6 @@ Airline logos are trademarks, so this repository doesn't include any. To show th
 
 The display downloads them from the address set under **Settings > System > Network**, so that address must be reachable from the display.
 
-## Moving from the overhead.yaml package
-
-Both use the same entity name, so the package has to go first. Remove `overhead.yaml` from your packages, restart Home Assistant, and delete the old `sensor.overhead_flight` under **Settings > Devices & services > Entities**. Then add the integration.
-
 ## Tests
 
 Run `pytest`. The commands that install what it needs are in `.github/workflows/check.yml`.

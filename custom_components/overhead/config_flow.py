@@ -90,7 +90,7 @@ class OverheadConfigFlow(ConfigFlow, domain=DOMAIN):
         if not sources:
             return self.async_abort(reason="no_flightradar24")
         # Another entity would push ours to sensor.overhead_flight_2, which the display
-        # doesn't read. This happens after using the overhead.yaml package.
+        # doesn't read.
         existing = er.async_get(self.hass).async_get(ENTITY_ID)
         if (existing and existing.platform != DOMAIN) or (
             not existing and self.hass.states.get(ENTITY_ID)

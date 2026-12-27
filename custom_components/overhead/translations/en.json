@@ -23,7 +23,7 @@
     },
     "abort": {
       "no_flightradar24": "Install and set up the Flightradar24 integration first, then add Overhead again.",
-      "entity_id_taken": "Another entity already uses {entity_id}. If you used the overhead.yaml package, remove the file, restart Home Assistant, delete the old entity under Settings > Devices & services > Entities, then add Overhead again."
+      "entity_id_taken": "Another entity already uses {entity_id}. Rename or delete it under Settings > Devices & services > Entities, then add Overhead again."
     }
   },
   "options": {
