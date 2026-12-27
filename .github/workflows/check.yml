@@ -33,6 +33,8 @@ jobs:
       - uses: home-assistant/actions/hassfest@master
 
   hacs:
+    # It can only check public repositories
+    if: github.event.repository.private != true
     runs-on: ubuntu-latest
     steps:
       - uses: hacs/action@main
