@@ -1,6 +1,7 @@
 {
   "domain": "overhead",
   "name": "Overhead",
+  "categories": ["vehicles_transport.flights"],
   "codeowners": ["@darchambault"],
   "config_flow": true,
   "documentation": "https://github.com/darchambault/ha-overhead",
